@@ -1,4 +1,4 @@
-cd "c:\Users\HP\Downloads\Blood-Bank-Management-System-master\Blood-Bank-Management-System-master\BloodBankManagementSystem" ; cmd.exe /c "java -cp build\classes;lib\jcalendar-1.4.jar;lib\mysql-connector-j-8.1.0.jar splash"cd "c:\Users\HP\Downloads\Blood-Bank-Management-System-master\Blood-Bank-Management-System-master\BloodBankManagementSystem" ; cmd.exe /c "java -cp build\classes;lib\jcalendar-1.4.jar;lib\mysql-connector-j-8.1.0.jar splash"# Blood Bank Management System
+# Blood Bank Management System
 
 A comprehensive **Java-based Swing GUI application** for managing blood bank operations including donor management, blood inventory tracking, and stock transactions. Built as a college project with NetBeans and MySQL.
 
